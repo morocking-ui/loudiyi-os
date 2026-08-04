@@ -1,0 +1,50 @@
+[
+  {
+    "id": "proj-001",
+    "name": "Villa Anfa - Portes et Fenêtres",
+    "nameAr": "فيلا أنفا - أبواب ونوافذ",
+    "clientName": "Famille Benjelloun",
+    "status": "active",
+    "startDate": "2026-06-01",
+    "deliveryDate": "2026-07-20",
+    "progress": 65,
+    "location": "Anfa, Casablanca",
+    "description": "Fabrication et installation de 12 portes et 18 fenêtres en bois massif"
+  },
+  {
+    "id": "proj-002",
+    "name": "Résidence Californie",
+    "nameAr": "إقامة كاليفورنيا",
+    "clientName": "Groupe Immobilier Atlas",
+    "status": "attention",
+    "startDate": "2026-05-15",
+    "deliveryDate": "2026-07-15",
+    "progress": 40,
+    "location": "Californie, Casablanca",
+    "description": "Menuiserie complète pour 6 appartements"
+  },
+  {
+    "id": "proj-003",
+    "name": "Showroom Ain Sebaa",
+    "nameAr": "معرض عين السبع",
+    "clientName": "Auto Distribution Maroc",
+    "status": "active",
+    "startDate": "2026-06-20",
+    "deliveryDate": "2026-08-01",
+    "progress": 25,
+    "location": "Ain Sebaa, Casablanca",
+    "description": "Façade vitrée et portes automatiques"
+  },
+  {
+    "id": "proj-004",
+    "name": "Villa Dar Bouazza",
+    "nameAr": "فيلا دار بوعزة",
+    "clientName": "M. Kadiri",
+    "status": "delayed",
+    "startDate": "2026-05-01",
+    "deliveryDate": "2026-07-05",
+    "progress": 80,
+    "location": "Dar Bouazza",
+    "description": "Escalier bois massif et rampe sur mesure"
+  }
+]

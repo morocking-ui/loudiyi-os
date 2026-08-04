@@ -1,0 +1,20 @@
+[
+  {
+    "id": "inst-001",
+    "projectId": "proj-001",
+    "clientName": "Famille Benjelloun",
+    "address": "Anfa, Casablanca",
+    "scheduledDate": "2026-07-14",
+    "status": "scheduled",
+    "teamAssigned": "Équipe A"
+  },
+  {
+    "id": "inst-002",
+    "projectId": "proj-003",
+    "clientName": "Auto Distribution Maroc",
+    "address": "Ain Sebaa, Casablanca",
+    "scheduledDate": "2026-07-13",
+    "status": "in-progress",
+    "teamAssigned": "Équipe B"
+  }
+]

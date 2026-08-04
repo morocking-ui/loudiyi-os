@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sit-001",
+    "projectId": "proj-001",
+    "situationNumber": "Situation N°001",
+    "amount": 45000,
+    "amountPaid": 0,
+    "issueDate": "2020-01-20",
+    "dueDate": "2020-02-05",
+    "status": "mise-en-demeure",
+    "validatedBy": "Chef de projet: Karim",
+    "notes": "Client claimed quality issues - No response from lawyer"
+  },
+  {
+    "id": "sit-002",
+    "projectId": "proj-002",
+    "situationNumber": "Situation 3",
+    "amount": 25000,
+    "amountPaid": 0,
+    "issueDate": "2026-05-18",
+    "dueDate": "2026-06-15",
+    "status": "relance-en-cours",
+    "validatedBy": "Chef de projet: Karim",
+    "notes": "Client disputing amount"
+  },
+  {
+    "id": "sit-003",
+    "projectId": "proj-003",
+    "situationNumber": "Situation 1",
+    "amount": 12000,
+    "amountPaid": 0,
+    "issueDate": "2026-06-20",
+    "dueDate": "2026-06-25",
+    "status": "en-attente-paiement",
+    "validatedBy": "Chef de projet: Sara",
+    "notes": "Client said will pay soon"
+  }
+]

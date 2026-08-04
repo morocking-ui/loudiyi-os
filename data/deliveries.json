@@ -1,0 +1,30 @@
+[
+  {
+    "id": "del-001",
+    "projectId": "proj-001",
+    "clientName": "Famille Benjelloun",
+    "address": "Anfa, Casablanca",
+    "scheduledDate": "2026-07-13",
+    "status": "scheduled",
+    "driverName": "Rachid"
+  },
+  {
+    "id": "del-002",
+    "projectId": "proj-002",
+    "clientName": "Groupe Immobilier Atlas",
+    "address": "Californie, Casablanca",
+    "scheduledDate": "2026-07-13",
+    "status": "in-transit",
+    "driverName": "Youssef"
+  },
+  {
+    "id": "del-003",
+    "projectId": "proj-004",
+    "clientName": "M. Kadiri",
+    "address": "Dar Bouazza",
+    "scheduledDate": "2026-07-13",
+    "status": "delayed",
+    "driverName": "Rachid",
+    "notes": "Retard dû à la circulation"
+  }
+]

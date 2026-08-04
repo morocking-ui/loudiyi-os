@@ -1,0 +1,73 @@
+[
+  {
+    "id": "rel-001",
+    "situationId": "sit-001",
+    "date": "2020-02-05T10:00:00Z",
+    "author": "Secrétariat",
+    "actionType": "email",
+    "level": "1ere-relance",
+    "result": "promesse-paiement",
+    "nextActionDate": "2020-02-20"
+  },
+  {
+    "id": "rel-002",
+    "situationId": "sit-001",
+    "date": "2020-03-01T10:00:00Z",
+    "author": "Secrétariat",
+    "actionType": "courrier-recommande",
+    "level": "2eme-relance",
+    "result": "promesse-paiement",
+    "nextActionDate": "2020-03-15"
+  },
+  {
+    "id": "rel-003",
+    "situationId": "sit-001",
+    "date": "2020-03-20T10:00:00Z",
+    "author": "Secrétariat",
+    "actionType": "courrier-recommande",
+    "level": "mise-en-demeure",
+    "result": "litige-qualite",
+    "nextActionDate": "2020-04-10"
+  },
+  {
+    "id": "rel-004",
+    "situationId": "sit-001",
+    "date": "2020-05-01T10:00:00Z",
+    "author": "Taoufik Loudiyi",
+    "actionType": "courrier-recommande",
+    "level": "mise-en-demeure-avocat",
+    "result": "pas-de-reponse",
+    "notes": "Case sent to lawyer"
+  },
+  {
+    "id": "rel-005",
+    "situationId": "sit-002",
+    "date": "2026-06-10T09:00:00Z",
+    "author": "Secrétariat",
+    "actionType": "email",
+    "level": "1ere-relance",
+    "result": "pas-de-reponse",
+    "nextActionDate": "2026-07-01"
+  },
+  {
+    "id": "rel-006",
+    "situationId": "sit-002",
+    "date": "2026-07-01T09:00:00Z",
+    "author": "Secrétariat",
+    "actionType": "email",
+    "level": "2eme-relance",
+    "result": "pas-de-reponse",
+    "nextActionDate": "2026-07-20",
+    "notes": "Client disputing amount - follow up needed"
+  },
+  {
+    "id": "rel-007",
+    "situationId": "sit-003",
+    "date": "2026-07-05T09:00:00Z",
+    "author": "Secrétariat",
+    "actionType": "email",
+    "level": "1ere-relance",
+    "result": "promesse-paiement",
+    "nextActionDate": "2026-07-20"
+  }
+]
